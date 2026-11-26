@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars. Values come from `terraform output` in ../terraform.
+
+environment                 = "prod"
+aws_region                  = "us-east-1"
+azure_tenant_id             = "00000000-0000-0000-0000-000000000000"
+agent_identity_principal_id = "11111111-1111-1111-1111-111111111111"
+
+# Example: a US cross-region inference profile and the model it routes to.
+bedrock_resource_arns = [
+  "arn:aws:bedrock:us-east-1:123456789012:inference-profile/us.anthropic.claude-...",
+  "arn:aws:bedrock:*::foundation-model/anthropic.claude-...",
+]
